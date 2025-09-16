@@ -4,6 +4,7 @@
 ### Concepts
 > [!TIP]
 > A general wiring diagram can be found [here](Diff_cooler_wiring_diagram.drawio.pdf).
+
 **Summary**
 
 180F Setrab Thermal switch act as our "trigger" to power on the oil pump and the fan. The reason behind this is Mocal and BMW (in the M2 CS Racing technical documentation) specify that circulating 75W140 gear oil while cold can put significant strain on the EOP2 oil pump. 
