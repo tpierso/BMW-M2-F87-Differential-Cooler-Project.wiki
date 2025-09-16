@@ -20,7 +20,7 @@
 | Deutsch DTP04 Full Kit 12-14 AWG gold plated terminals | 1 | Prowire USA sells these as a kit. Totally overkill, but buy once, cry once. | 
 | Deutsch DTP02 Full Kit 12-14 AWG gold plated terminals | 2 | Prowire USA sells these qas a kit. Totally overkill, but buy once, cry once. | 
 
-## AN Hose details
+# AN Hose details
 
 | **Part name** | **Size** | **Length (seat-to-seat)** | **Quantity** | **Fitting/Terminal 1** | **Fitting/Terminal 2**| Install Location | **Notes** |
 |---|---|---|---|---|---|---|---|
@@ -28,5 +28,5 @@
 | Raceflux SS braided PTFE AN Custom Hose | AN6 | 12" | 1 | Straight AN6 female fitting | Straight AN6 female fitting | Diff outlet to Dry Break | 1/2 Silicone Fiberglass fire sleeve for whole line length |
 | Raceflux SS braided PTFE AN Custom Hose | AN6 | 46" | 1 | Straight AN6 female fitting | Straight AN6 female fitting | Radiator Out to diff in| 1/2 Silicone Fiberglass fire sleeve for whole line length | 
 
-## Wiring details
-### Coming Soon!
+# Wiring details
+## Coming Soon!
