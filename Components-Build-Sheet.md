@@ -29,4 +29,4 @@
 | Raceflux SS braided PTFE AN Custom Hose | AN6 | 46" | 1 | Straight AN6 female fitting | Straight AN6 female fitting | Radiator Out to diff in| 1/2 Silicone Fiberglass fire sleeve for whole line length | 
 
 ## Wiring details
-### > Coming Soon!
+### Coming Soon!
