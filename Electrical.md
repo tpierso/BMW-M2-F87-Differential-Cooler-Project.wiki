@@ -2,7 +2,7 @@
 > I am quite a notice with vehicle wiring, but this was something I conceptualized. The harness is still yet to be built out, so more will be coming. Always verify with other source knowledgeable on the subject or pay a professional if you're uncomfortable. Also, its always best to err on the side of caution with wire gauge sizing--fires happen and that's likely going to be where it starts. 
  
 ### Concepts
-> A general wiring diagram can be found [here](Diff_cooler_wiring_diagram.drawio.pdf).
+> A general wiring diagram can be found [here] (https://github.com/tpierso/BMW-M2-F87-Differential-Cooler-Project/blob/main/Diff_cooler_wiring_diagram%20(bussed%20variation).drawio.pdf).
 
 **Summary**
 
