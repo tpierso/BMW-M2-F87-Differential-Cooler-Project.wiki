@@ -8,24 +8,25 @@
 
 180F Setrab Thermal switch act as our "trigger" to power on the oil pump and the fan. The reason behind this is Mocal and BMW (in the M2 CS Racing technical documentation) specify that circulating 75W140 gear oil while cold can put significant strain on the EOP2 oil pump. 
 
-**Fuse Box and Fuses**
-The BMW F-Series rear power distribution box has empty fuses that are already fused, but don't have any devices connected to them. The idea would be to leverage the stock fuse box. This allows power only to be supplied when ignition is on. We would leverage 3 fused positions: 
-  1. Setrab 180F Thermal Switch
-  2. Mocal EOP2 Oil Pump
-  3. SPAL 6.5" Puller Fan  
+**Fuses and Relays**
+The BMW F-Series rear power distribution box has empty fuses that are already fused, but don't have any devices connected to them. Terminal 15 requires ignition for it to power on the device; however, it is meant for lower powered devices. 
+
+As such, I decided to leverage a bussed version of the Eaton Bussman boxes--one bus would supply 12V+ power from the battery to the Eaton box. The other bus would provide the signal from the thermal switch. 
+
+To ensure safety, I am using a Type-3 30A circuit breaker (manual reset) between the battery and the Eaton to provide extra safety. Both devices in the Eaton would also be fused.
+
+In the Eaton Bussman, I would be running a 15A fuse for the fan and a 7.5A fuse for the oil pump. Power from the fuse to terminal 30 on each relay would just need a jumper in the Eaton. Both 12V to the devices and ground for the relays would route out of the box--the ground to the OEM ground blade plate in the trunk and to the 12V out to the respective devices. 
+
+The thermal switch (discussed below) would have its power wire route to the factory fuse box on a 5A fuse in terminal 15 (KL15) --essentially this would only power the thermal switch with ignition on. This way--despite the Eaton being on uninterrupted power from the battery--would only energize the relays when the ignition is on as the thermal switch requires 12V power to provide signal to terminal 86 on the relays. 
 
 **Relays**
-While the electrical system on BMW F-Series cars have relays already in the mix, we'll be using a relay both for extra protection and to meet the power requirements of the thermal switch (explained below). Additionally, I wanted to ensure each device was on its own fuse, that way if the fan pops the fuse, the pump will still operate. 
+While the electrical system on BMW F-Series cars have relays already in the mix, KL15 is typically used for lower voltage devices. The relays in the Eaton are added to ensure we can keep strain off the factory electrical devices and fuse box, but still have intelligent triggering around the added devices.
 
-  * Terminal 86 will be connected to the thermal switch for signal and to energize the relay.
-  * Terminal 85 will be used to connect the lower power side to ground
-  * Terminal 30 will be connected to the respective fuse
+  * Terminal 86 is bussed to the terminal 86 buss on the Eaton, which is connected to the signal wire on the thermal switch. This will energize the relay.
+  * Terminal 85 will be used to connect the lower power side to ground in the trunk via the OEM bladed ground point.
+  * Terminal 30 will be connected to the respective fuse via jumper in the Eaton.
   * Terminal 87 will be connected to 12V power for each respective device
 
-To explain the logic, the thermal switch will be what energizes the coil and it should close the high power size thus powering the system. 
-
-> [!TIP]
-> you could likely go with a 20A relay for the 6.5 SPAL fan and a 15A for the oil pump, but additional overhead doesn't hurt in my opinion and isn't cost prohibitive. 
 
 **Thermal Switch**
 It interestingly enough has a 12V positive signal and a 12V power connection--essentially it completes the circuit when 180F is read and opens the circuit and uses the small amount of current to trigger the device. 
